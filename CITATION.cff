@@ -1,0 +1,37 @@
+cff-version: 1.2.0
+message: If you use this repository, please cite the paper below.
+type: software
+title: ODSExperiment
+repository-code: https://github.com/ASSERT-KTH/ODSExperiment
+authors:
+- family-names: Ye
+  given-names: He
+- family-names: Gu
+  given-names: Jian
+- family-names: Martinez
+  given-names: Matias
+- family-names: Durieux
+  given-names: Thomas
+- family-names: Monperrus
+  given-names: Martin
+preferred-citation:
+  type: article
+  title: Automated Classification of Overfitting Patches with Statically Extracted Code Features
+  authors:
+  - family-names: Ye
+    given-names: He
+  - family-names: Gu
+    given-names: Jian
+  - family-names: Martinez
+    given-names: Matias
+  - family-names: Durieux
+    given-names: Thomas
+  - family-names: Monperrus
+    given-names: Martin
+  year: 2022
+  journal: IEEE Transactions on Software Engineering
+  doi: 10.1109/TSE.2021.3071750
+  url: https://arxiv.org/abs/1910.12057
+  identifiers:
+  - type: other
+    value: arXiv:1910.12057
